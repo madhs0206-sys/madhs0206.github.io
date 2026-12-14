@@ -1,98 +1,288 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madhushree B | Developer Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <title>Madhushree B | Portfolio</title>
 </head>
-<body class="bg-slate-900 text-slate-100">
 
-    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
-        <h1 class="text-2xl font-bold tracking-tight text-blue-500 uppercase">Madhushree B</h1>
-        <div class="space-x-6">
+<body class="bg-slate-950 text-white">
+
+    <!-- Navigation -->
+    <nav class="max-w-6xl mx-auto p-6 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-400">MB.</h1>
+
+        <div class="space-x-5 text-sm">
+            <a href="#about" class="hover:text-blue-400">About</a>
             <a href="#projects" class="hover:text-blue-400">Projects</a>
             <a href="#skills" class="hover:text-blue-400">Skills</a>
-            <a href="resume1.pdf" target="_blank" class="bg-blue-600 px-4 py-2 rounded-lg font-bold hover:bg-blue-500 transition shadow-lg shadow-blue-900/20">View Resume</a>
+            <a href="#contact" class="hover:text-blue-400">Contact</a>
         </div>
     </nav>
 
-    <header class="py-20 text-center px-4">
-        <h2 class="text-5xl md:text-6xl font-extrabold mb-6 bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">
-            Aspiring Engineering Professional
-        </h2>
-        <p class="text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed">
-            B.Tech Computer Science student at <strong>Easwari Engineering College</strong>. 
-            Focused on <strong>Artificial Intelligence, Data Science</strong>, and robust programming. 
-            Bringing discipline from the mat to the machine.
+    <!-- Hero -->
+    <header class="min-h-[75vh] flex flex-col justify-center items-center text-center px-6">
+
+        <p class="text-blue-400 font-semibold mb-4">
+            COMPUTER SCIENCE ENGINEERING STUDENT
         </p>
+
+        <h2 class="text-5xl md:text-7xl font-extrabold mb-6">
+            Hi, I'm <span class="text-blue-400">Madhushree.</span>
+        </h2>
+
+        <p class="text-slate-400 text-lg max-w-2xl leading-relaxed">
+            Aspiring Software Developer passionate about building
+            practical applications, exploring Artificial Intelligence,
+            and solving real-world problems through technology.
+        </p>
+
+        <div class="flex gap-4 mt-8 flex-wrap justify-center">
+            <a href="#projects"
+               class="bg-blue-600 hover:bg-blue-500 px-6 py-3 rounded-lg font-semibold">
+                View Projects
+            </a>
+
+            <a href="resume1.pdf" target="_blank"
+               class="border border-slate-600 hover:border-blue-400 px-6 py-3 rounded-lg">
+                View Resume
+            </a>
+        </div>
     </header>
 
-    <section id="projects" class="max-w-6xl mx-auto py-12 px-6">
-        <h3 class="text-3xl font-bold mb-10 border-b-4 border-blue-600 inline-block">Technical Highlights</h3>
-        <div class="grid md:grid-cols-2 gap-8">
-            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition-all shadow-xl group">
-                <h4 class="text-2xl font-bold mb-3 group-hover:text-blue-400 text-emerald-400">Multi-User Chat Simulator</h4>
-                <p class="text-slate-300 mb-4">A real-time Java messaging system integrated with Firebase Firestore for seamless data syncing.</p>
-                <div class="flex gap-2 text-xs font-mono">
-                    <span class="bg-slate-700 px-3 py-1 rounded-full text-blue-300">Java</span>
-                    <span class="bg-slate-700 px-3 py-1 rounded-full text-blue-300">Firebase</span>
-                    <span class="bg-slate-700 px-3 py-1 rounded-full text-blue-300">Firestore</span>
-                </div>
-            </div>
-            <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700 hover:border-blue-500 transition-all shadow-xl group">
-                <h4 class="text-2xl font-bold mb-3 group-hover:text-blue-400 text-emerald-400">Hackathons & Events</h4>
-                <p class="text-slate-300 mb-4">Active participant in college technical events, focusing on <strong>problem-solving</strong> and <strong>team leadership</strong>.</p>
-                <div class="flex gap-2 text-xs font-mono">
-                    <span class="bg-slate-700 px-3 py-1 rounded-full text-blue-300">Leadership</span>
-                    <span class="bg-slate-700 px-3 py-1 rounded-full text-blue-300">Collaboration</span>
-                </div>
-            </div>
+    <!-- About -->
+    <section id="about" class="max-w-5xl mx-auto py-20 px-6">
+
+        <h3 class="text-3xl font-bold mb-8">
+            About Me
+        </h3>
+
+        <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl">
+            <p class="text-slate-300 leading-8">
+                I am a Computer Science Engineering student at
+                Easwari Engineering College, interested in software
+                development, Artificial Intelligence, and emerging
+                technologies.
+
+                I enjoy building applications, learning new technologies,
+                and improving my problem-solving skills through
+                hands-on projects and technical challenges.
+            </p>
         </div>
     </section>
 
-    <section id="skills" class="max-w-6xl mx-auto py-12 px-6">
-        <div class="grid md:grid-cols-2 gap-12">
-            <div>
-                <h3 class="text-3xl font-bold mb-8 border-b-4 border-emerald-500 inline-block text-emerald-500">Skills</h3>
-                <ul class="space-y-4">
-                    <li class="flex justify-between"><span>C, Python, Java</span><span class="text-emerald-400 italic">Foundational</span></li>
-                    <li class="flex justify-between"><span>English & Tamil</span><span class="text-emerald-400">Fluent</span></li>
-                    <li class="flex justify-between"><span>Japanese & Korean</span><span class="text-emerald-400 italic">Basics</span></li>
-                </ul>
+    <!-- Experience -->
+    <section class="max-w-5xl mx-auto py-12 px-6">
+
+        <h3 class="text-3xl font-bold mb-8">Experience</h3>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <div class="bg-slate-900 border border-slate-800 p-7 rounded-xl">
+                <h4 class="text-xl font-bold text-blue-400">
+                    ML Engineer
+                </h4>
+                <p class="text-slate-400 mt-1">OUANTUM | July – September 2026</p>
+                <p class="text-slate-300 mt-4 leading-7">
+                    Worked on machine learning workflows, data preprocessing,
+                    dataset verification, and model evaluation.
+                </p>
             </div>
-            <div>
-                <h3 class="text-3xl font-bold mb-8 border-b-4 border-amber-500 inline-block text-amber-500">Athletics</h3>
-                <div class="space-y-4">
-                    <div class="bg-slate-800/50 p-4 rounded-lg border-l-4 border-amber-500 flex justify-between items-center">
-                        <p class="font-bold">State Level Taekwondo Player</p>
-                        <span class="text-xl">🥋</span>
-                    </div>
-                    <div class="bg-slate-800/50 p-4 rounded-lg border-l-4 border-amber-500 flex justify-between items-center">
-                        <p class="font-bold">District Level Silambam Player</p>
-                        <span class="text-xl">⚔️</span>
-                    </div>
-                </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-7 rounded-xl">
+                <h4 class="text-xl font-bold text-blue-400">
+                    IoT Intern
+                </h4>
+                <p class="text-slate-400 mt-1">
+                    Atal Incubation Centre – PEC Foundation | May – June 2026
+                </p>
+                <p class="text-slate-300 mt-4 leading-7">
+                    Worked with Raspberry Pi 5, Python, object detection,
+                    camera interfacing, and database integration.
+                </p>
             </div>
+
         </div>
     </section>
 
+    <!-- Projects -->
+    <section id="projects" class="max-w-6xl mx-auto py-20 px-6">
+
+        <h3 class="text-3xl font-bold mb-10">
+            Featured Projects
+        </h3>
+
+        <div class="grid md:grid-cols-2 gap-7">
+
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-blue-500 transition">
+                <p class="text-blue-400 text-sm mb-3">FULL-STACK DEVELOPMENT</p>
+                <h4 class="text-2xl font-bold mb-4">SmartDesk</h4>
+                <p class="text-slate-400 leading-7 mb-5">
+                    An IT Service Desk platform for creating, assigning,
+                    tracking, and resolving support tickets with SLA
+                    priority management.
+                </p>
+                <p class="text-sm text-blue-300">
+                    React · Node.js · Express · MongoDB
+                </p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-blue-500 transition">
+                <p class="text-blue-400 text-sm mb-3">ARTIFICIAL INTELLIGENCE</p>
+                <h4 class="text-2xl font-bold mb-4">Nova</h4>
+                <p class="text-slate-400 leading-7 mb-5">
+                    An AI-powered conversational companion featuring
+                    context-aware responses, conversation history,
+                    and grounding exercises.
+                </p>
+                <p class="text-sm text-blue-300">
+                    React · JavaScript · Tailwind CSS · Gemini API
+                </p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-blue-500 transition">
+                <p class="text-blue-400 text-sm mb-3">WEB DEVELOPMENT</p>
+                <h4 class="text-2xl font-bold mb-4">Safe Haven</h4>
+                <p class="text-slate-400 leading-7 mb-5">
+                    An emergency response and safety portal with
+                    location sharing, SOS calling, and Quick Exit.
+                </p>
+                <p class="text-sm text-blue-300">
+                    HTML · Tailwind CSS · JavaScript
+                </p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl hover:border-blue-500 transition">
+                <p class="text-blue-400 text-sm mb-3">COMPUTER VISION</p>
+                <h4 class="text-2xl font-bold mb-4">
+                    OCR-Based Evaluation System
+                </h4>
+                <p class="text-slate-400 leading-7 mb-5">
+                    An OCR-based system for answer paper text extraction
+                    and attendance management using fingerprint and QR
+                    technologies.
+                </p>
+                <p class="text-sm text-blue-300">
+                    Python · OpenCV · OCR · Raspberry Pi
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="max-w-5xl mx-auto py-20 px-6">
+
+        <h3 class="text-3xl font-bold mb-10">Technical Skills</h3>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-5">
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">Programming</h4>
+                <p class="text-slate-400">Java · Python · C · JavaScript</p>
+            </div>
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">Web Development</h4>
+                <p class="text-slate-400">HTML · CSS · React · Node.js · Express</p>
+            </div>
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">Databases</h4>
+                <p class="text-slate-400">MySQL · MongoDB</p>
+            </div>
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">AI & Computer Vision</h4>
+                <p class="text-slate-400">Gemini API · OpenCV · OCR</p>
+            </div>
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">Tools</h4>
+                <p class="text-slate-400">Git · GitHub · Raspberry Pi</p>
+            </div>
+
+            <div class="bg-slate-900 p-6 rounded-xl">
+                <h4 class="font-bold text-blue-400 mb-3">Languages</h4>
+                <p class="text-slate-400">English · Tamil</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="max-w-5xl mx-auto py-16 px-6">
+
+        <h3 class="text-3xl font-bold mb-8">Beyond Technology</h3>
+
+        <div class="grid md:grid-cols-2 gap-6">
+
+            <div class="bg-slate-900 p-7 rounded-xl border-l-4 border-amber-500">
+                <h4 class="text-xl font-bold">Taekwondo</h4>
+                <p class="text-slate-400 mt-2">
+                    State-level player
+                </p>
+            </div>
+
+            <div class="bg-slate-900 p-7 rounded-xl border-l-4 border-amber-500">
+                <h4 class="text-xl font-bold">Silambam</h4>
+                <p class="text-slate-400 mt-2">
+                    District-level player
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
     <section id="contact" class="max-w-4xl mx-auto py-20 px-6 text-center">
-        <div class="bg-slate-800 p-10 rounded-3xl border border-slate-700 shadow-2xl">
-            <h3 class="text-3xl font-bold mb-6">Let's Connect</h3>
-            <p class="text-xl font-semibold mb-2 text-blue-400">Madhushree B</p>
-            <p class="text-slate-300">📍 Nanganallur, Chennai-600 061</p>
-            <p class="text-slate-300">📞 9042472088</p>
-            <p class="text-slate-300 mb-8">📧 madhs0206@gmail.com</p>
-            <div class="flex justify-center space-x-6">
-                <a href="#" class="bg-slate-700 p-3 rounded-full hover:bg-blue-600 transition">GitHub</a>
-                <a href="#" class="bg-slate-700 p-3 rounded-full hover:bg-blue-600 transition">LinkedIn</a>
+
+        <div class="bg-slate-900 border border-slate-800 p-10 rounded-2xl">
+
+            <h3 class="text-3xl font-bold mb-5">Let's Connect</h3>
+
+            <p class="text-slate-400 mb-8">
+                Interested in opportunities, collaborations,
+                and building something meaningful.
+            </p>
+
+            <div class="space-y-4 text-slate-300">
+                <p>
+                    Email:
+                    <a href="mailto:madhs0206@gmail.com"
+                       class="text-blue-400 hover:underline">
+                        madhs0206@gmail.com
+                    </a>
+                </p>
+
+                <p>Chennai, India</p>
+            </div>
+
+            <div class="flex justify-center gap-5 mt-8">
+
+                <!-- GitHub URL -->
+                <a href="https://github.com/madhs0206-sys"
+                   target="_blank"
+                   class="bg-slate-700 hover:bg-blue-600 px-6 py-3 rounded-lg">
+                    GitHub
+                </a>
+
+                <!-- LinkedIn URL -->
+                <a href="https://www.linkedin.com/in/madhushree-b-4a0813334/"
+                   target="_blank"
+                   class="bg-slate-700 hover:bg-blue-600 px-6 py-3 rounded-lg">
+                    LinkedIn
+                </a>
+
             </div>
         </div>
     </section>
 
-    <footer class="py-10 text-center text-slate-600 text-sm">
-        Built with Tailwind CSS & Discipline
+    <!-- Footer -->
+    <footer class="text-center py-8 text-slate-600 border-t border-slate-800">
+        © 2026 Madhushree B. Built with HTML and Tailwind CSS.
     </footer>
 
 </body>
